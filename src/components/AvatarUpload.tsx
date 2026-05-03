@@ -38,7 +38,7 @@ export default function AvatarUpload() {
 
   return (
     <div 
-      className="relative z-10 w-24 h-24 bg-slate-950/90 rounded-[2rem] border border-slate-700 flex flex-col items-center justify-center shadow-2xl transition-all duration-500 overflow-hidden group cursor-pointer"
+      className="relative z-10 w-48 h-48 bg-slate-950/90 rounded-[3rem] border border-slate-700 flex flex-col items-center justify-center shadow-2xl transition-all duration-500 overflow-hidden group cursor-pointer"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       onClick={() => fileInputRef.current?.click()}
@@ -60,20 +60,20 @@ export default function AvatarUpload() {
             exit={{ opacity: 0 }}
             className="absolute inset-0"
           >
-            <img src={image} alt="Profile" className="w-full h-full object-cover" />
+            <img src={image} alt="Profile" referrerPolicy="no-referrer" className="w-full h-full object-cover" />
             
             {/* Overlay on Hover */}
             <motion.div 
               initial={{ opacity: 0 }}
               animate={{ opacity: isHovered ? 1 : 0 }}
-              className="absolute inset-0 bg-slate-900/60 backdrop-blur-[2px] flex items-center justify-center gap-2"
+              className="absolute inset-0 bg-slate-900/60 backdrop-blur-[2px] flex items-center justify-center gap-4"
             >
-              <Upload size={16} className="text-white" />
+              <Upload size={24} className="text-white" />
               <button 
                 onClick={removeImage}
-                className="p-1 hover:bg-red-500/20 rounded-full text-red-400 transition-colors"
+                className="p-2 hover:bg-red-500/20 rounded-full text-red-400 transition-colors"
               >
-                <X size={14} />
+                <X size={20} />
               </button>
             </motion.div>
           </motion.div>
@@ -83,18 +83,18 @@ export default function AvatarUpload() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="flex flex-col items-center justify-center text-center p-2"
+            className="flex flex-col items-center justify-center text-center p-4"
           >
-            <div className="w-10 h-10 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-400 mb-1 group-hover:scale-110 transition-transform">
-              <Camera size={20} />
+            <div className="w-16 h-16 bg-indigo-500/10 rounded-2xl flex items-center justify-center text-indigo-400 mb-2 group-hover:scale-110 transition-transform">
+              <Camera size={32} />
             </div>
-            <span className="text-[8px] font-bold text-slate-500 uppercase tracking-widest mt-1">Upload PFP</span>
+            <span className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mt-2">Upload PFP</span>
           </motion.div>
         )}
       </AnimatePresence>
 
       {/* Subtle Bottom Glow */}
-      {!image && <div className="w-8 h-1 bg-indigo-500 rounded-full mt-1 opacity-50" />}
+      {!image && <div className="w-12 h-1.5 bg-indigo-500 rounded-full mt-2 opacity-50" />}
     </div>
   );
 }

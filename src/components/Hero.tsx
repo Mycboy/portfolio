@@ -74,7 +74,7 @@ export default function Hero() {
           transition={{ delay: 0.4, duration: 1 }}
           className="hidden lg:flex justify-center relative z-10"
         >
-          <div className="relative w-[500px] h-[500px] flex items-center justify-center">
+          <div className="relative w-[400px] h-[400px] flex items-center justify-center">
              {/* Orbital Rings */}
              <motion.div 
                animate={{ rotate: 360 }}
@@ -100,7 +100,7 @@ export default function Hero() {
                }}
                transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
                style={{ perspective: 1000 }}
-               className="relative w-64 h-64 bg-gradient-to-br from-white/10 via-white/5 to-transparent rounded-full border border-white/20 backdrop-blur-3xl shadow-[0_0_100px_rgba(79,70,229,0.2)] flex items-center justify-center group"
+               className="relative w-64 h-64 md:w-[320px] md:h-[320px] bg-gradient-to-br from-white/10 via-white/5 to-transparent rounded-full border border-white/20 backdrop-blur-3xl shadow-[0_0_100px_rgba(79,70,229,0.2)] flex items-center justify-center group"
              >
                 {/* Internal Glow */}
                 <div className="absolute inset-4 rounded-full bg-indigo-500/10 blur-2xl animate-pulse" />

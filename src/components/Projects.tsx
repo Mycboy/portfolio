@@ -47,6 +47,14 @@ export default function Projects() {
                 "h-64 rounded-2xl mb-6 relative overflow-hidden bg-gradient-to-br",
                 project.imageColor
               )}>
+                 {project.image && (
+                   <img 
+                     src={project.image} 
+                     alt={project.title}
+                     referrerPolicy="no-referrer"
+                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                   />
+                 )}
                  <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500" />
                  <div className="absolute top-4 left-4 flex gap-2">
                     {project.tags.map(tag => (

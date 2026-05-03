@@ -6,6 +6,7 @@ export interface Project {
   link: string;
   behance?: string;
   imageColor: string;
+  image?: string;
 }
 
 export interface Skill {
