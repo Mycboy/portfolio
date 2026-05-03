@@ -9,8 +9,8 @@ export default function Hero() {
       <div className="absolute top-1/4 -left-20 w-96 h-96 bg-indigo-600/10 blur-[120px] rounded-full pointer-events-none" />
       <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-blue-600/10 blur-[120px] rounded-full pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-1 gap-12 items-center w-full relative">
-        <div className="space-y-10 max-w-5xl">
+      <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center w-full relative">
+        <div className="space-y-10 max-w-2xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -32,34 +32,14 @@ export default function Hero() {
               Experiences.
             </motion.h1>
 
-            <div className="flex flex-col md:flex-row items-center gap-12 md:gap-48">
-              <motion.p
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.2 }}
-                className="text-lg md:text-xl text-slate-400 max-w-md font-medium leading-relaxed shrink-0"
-              >
-                Hi, I'm <span className="text-white font-bold">{PERSONAL_INFO.name}</span>. Full-stack developer focused on creating high-performance web applications and elegant UI/UX designs.
-              </motion.p>
-
-              <motion.div 
-                initial={{ opacity: 0, scale: 0, rotate: -20 }}
-                animate={{ opacity: 1, scale: 1, rotate: 0 }}
-                transition={{ delay: 0.8, type: "spring", stiffness: 200 }}
-                className="group relative shrink-0 md:ml-auto md:-translate-x-[60px]"
-              >
-                <div className="w-64 h-64 md:w-96 md:h-96 rounded-full border-4 border-indigo-500/30 p-2 bg-slate-900 shadow-[0_0_100px_rgba(79,70,229,0.5)] overflow-hidden relative">
-                   <img 
-                     src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600&h=600" 
-                     alt="Profile Accent"
-                     className="w-full h-full object-cover rounded-full mix-blend-luminosity group-hover:mix-blend-normal hover:scale-110 transition-all duration-700"
-                   />
-                   <div className="absolute inset-0 bg-gradient-to-tr from-indigo-500/20 via-transparent to-blue-500/20 group-hover:opacity-0 transition-opacity" />
-                </div>
-                {/* Decorative ring around the image */}
-                <div className="absolute -inset-8 border border-indigo-500/20 rounded-full animate-[spin_10s_linear_infinite] pointer-events-none" />
-              </motion.div>
-            </div>
+            <motion.p
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2 }}
+              className="text-lg md:text-xl text-slate-400 max-w-md font-medium leading-relaxed"
+            >
+              Hi, I'm <span className="text-white font-bold">{PERSONAL_INFO.name}</span>. Full-stack developer focused on creating high-performance web applications and elegant UI/UX designs.
+            </motion.p>
           </div>
 
           <motion.div
